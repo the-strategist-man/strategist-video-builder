@@ -254,6 +254,6 @@ jobs:
               fields="id,name"
           ).execute()
 
-          print(f"Video uploaded successfully: {output.name}")
-
+      print(f"Video uploaded successfully: {output.name}")
+PY
           python build_video.py
